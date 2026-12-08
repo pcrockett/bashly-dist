@@ -1,14 +1,13 @@
 [tools]
+"aqua:owenlamont/ryl" = { version = "latest", os = ["linux", "macos/arm64"] }
+"conda:ryl" = { version = "latest", os = ["macos/x64"] }
 jactionlint = "latest"
 just = "latest"
 pre-commit = "latest"
-python = "3.14" # only for yamllint below
 ruby = "latest"
 shellcheck = "latest"
 shfmt = "latest"
-uv = "latest" # only for yamllint below
 yamlfmt = "latest"
-yamllint = "latest"
 zizmor = "latest"
 
 [settings]
