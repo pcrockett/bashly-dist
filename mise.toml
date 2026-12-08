@@ -2,6 +2,7 @@
 jactionlint = "latest"
 just = "latest"
 pre-commit = "latest"
+python = "3.14" # only for yamllint below
 ruby = "latest"
 shellcheck = "latest"
 shfmt = "latest"
